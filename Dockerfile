@@ -20,7 +20,7 @@ RUN groupadd -g 1234 pubsubgroup \
     && useradd -m -u 1234 -g pubsubgroup pubsubuser
 
 RUN chown -R 1234:1234 /app/server/
-USER pubsubuser
+USER 1234
 WORKDIR /app/server/certs
 
 RUN openssl genrsa -des3 -passout pass:x -out server.pass.key 2048 \
