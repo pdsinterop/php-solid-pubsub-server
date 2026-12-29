@@ -18,7 +18,7 @@
     "name": "pdsinterop/solid-pubsub-server",
     "require": {
         "php": "~8.3",
-        "phrity/websocket": "^3.4"
+        "phrity/websocket": "^3.8"
     },
     "require-dev": {
         "phpunit/phpunit": "*"
